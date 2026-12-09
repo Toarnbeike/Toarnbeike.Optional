@@ -2,6 +2,9 @@
 [![.NET 10](https://img.shields.io/badge/.NET-10.0-blueviolet.svg)](https://dotnet.microsoft.com/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+## Toarnbeike.Optional is retiring
+With the introduction of .net11 I switched to union type Options, and the Options are part of the [Functional](https://github.com/Toarnbeike/Toarnbeike.Functional) package.
+
 # Toarnbeike.Optional
 
 This package provides a **lightweight and expressive [Option (Maybe) monad](https://en.wikipedia.org/wiki/Option_type)** for explicit handling of missing values in .NET.  
